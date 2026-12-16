@@ -85,4 +85,4 @@
 
 ## Для справки
 
-[Отчёт ОМ-2 (PDF)](materials/om2.pdf) · [Редактируемые диаграммы ОМ-2](materials/om2-diagrams.md) · [Глоссарий](GLOSSARY.md)
+[Отчёт ОМ-1 (PDF)](materials/om1.pdf) · [Отчёт ОМ-2 (PDF)](materials/om2.pdf) · [Редактируемые диаграммы ОМ-2](materials/om2-diagrams.md) · [Глоссарий](GLOSSARY.md)
